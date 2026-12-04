@@ -2,7 +2,7 @@
 
 Open data from [SaaS Price Watcher](https://getsaaswatcher.com): the prices of 300+ SaaS tools and every price change we have found, each with its date and its source.
 
-We read each vendor's own public pricing page and keep what it prints. When a price moves, we keep the old price, the new price, and a link to the page before and after. The files hold the same data as the site, and the site makes them again every night.
+We read each vendor's own public pricing page and keep what it prints. When a price moves, we keep the old price, the new price, and a link to the page before and after. The files here are a copy of the site's data as it was on 4 December 2026.
 
 | File | What it holds |
 |---|---|
@@ -10,23 +10,23 @@ We read each vendor's own public pricing page and keep what it prints. When a pr
 | [`price-changes.csv`](price-changes.csv) | Every price change: one row per plan and billing period that moved, with the day and the link of both readings. |
 | [`meta.json`](meta.json) | When the files were made and how many rows they hold. |
 
-Direct links, for a script or a spreadsheet. The newest files are always on the site:
-
-```
-https://getsaaswatcher.com/data/prices.csv
-https://getsaaswatcher.com/data/price-changes.csv
-```
-
-This repository keeps a copy of them, and its history:
+Direct links to the files here, for a script or a spreadsheet:
 
 ```
 https://raw.githubusercontent.com/ibourekmoad/saas-pricing-data/main/prices.csv
 https://raw.githubusercontent.com/ibourekmoad/saas-pricing-data/main/price-changes.csv
 ```
 
+For today's prices, use the site. It makes the same two files again every night:
+
+```
+https://getsaaswatcher.com/data/prices.csv
+https://getsaaswatcher.com/data/price-changes.csv
+```
+
 ## Read this before you use the numbers
 
-- **A price is as old as its reading.** `read_on` is the day a price was read and `read_from` says where. `vendor page` is our own reading of the live page. `archived page` is a copy of that page kept by the Internet Archive. For now most rows still come from archived copies, and some of those are more than a year old. Filter on `read_on` when you need current prices.
+- **A price is as old as its reading.** `read_on` is the day a price was read and `read_from` says where. `vendor page` is our own reading of the live page. `archived page` is a copy of that page kept by the Internet Archive. In this copy most rows come from archived copies, and some of those are more than a year old. Filter on `read_on` when you need current prices.
 - **A change happened between two readings.** We know the price was one figure on `seen_before` and another on `seen_after`. When those two days are far apart, the change happened somewhere in between, and we do not know the day.
 - **List prices only.** The files hold what the vendor's public page prints. No discounts, no negotiated prices, nothing from behind a login.
 - **No currency conversion.** A price stays in the currency the vendor prints. We never convert, and we never compare prices across currencies.
@@ -80,9 +80,9 @@ A crawl runs every night and reads a few hundred pricing pages, never the same s
 
 The full method is on the site: [getsaaswatcher.com/methodology](https://getsaaswatcher.com/methodology/).
 
-## Updates
+## How current is it?
 
-The site makes the files every night, and the newest ones are always at `getsaaswatcher.com/data/`. This repository holds a copy. A small job ([`update.yml`](.github/workflows/update.yml)) fetches the files and checks them before they replace anything, so a broken file never takes the place of a good one. [`meta.json`](meta.json) says when the copy here was made, and the history of this repository is the history of the data.
+The files here were made on 4 December 2026 and are not updated. [`meta.json`](meta.json) has the exact time. The site makes the same files again every night, so the newest ones are always at `getsaaswatcher.com/data/`.
 
 ## Found a mistake?
 
