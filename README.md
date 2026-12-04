@@ -2,7 +2,7 @@
 
 Open data from [SaaS Price Watcher](https://getsaaswatcher.com): the prices of 300+ SaaS tools and every price change we have found, each with its date and its source.
 
-We read each vendor's own public pricing page and keep what it prints. When a price moves, we keep the old price, the new price, and a link to the page before and after. The files here hold the same data as the site and are made again with it every night.
+We read each vendor's own public pricing page and keep what it prints. When a price moves, we keep the old price, the new price, and a link to the page before and after. The files hold the same data as the site, and the site makes them again every night.
 
 | File | What it holds |
 |---|---|
@@ -10,7 +10,14 @@ We read each vendor's own public pricing page and keep what it prints. When a pr
 | [`price-changes.csv`](price-changes.csv) | Every price change: one row per plan and billing period that moved, with the day and the link of both readings. |
 | [`meta.json`](meta.json) | When the files were made and how many rows they hold. |
 
-Direct links, for a script or a spreadsheet:
+Direct links, for a script or a spreadsheet. The newest files are always on the site:
+
+```
+https://getsaaswatcher.com/data/prices.csv
+https://getsaaswatcher.com/data/price-changes.csv
+```
+
+This repository keeps a copy of them, and its history:
 
 ```
 https://raw.githubusercontent.com/ibourekmoad/saas-pricing-data/main/prices.csv
@@ -75,7 +82,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## Updates
 
-The site makes the files every night. A small scheduled job in this repository ([`update.yml`](.github/workflows/update.yml)) copies them here and checks them first, so a broken file never replaces a good one. The history of this repository is the history of the data.
+The site makes the files every night, and the newest ones are always at `getsaaswatcher.com/data/`. This repository holds a copy. A small job ([`update.yml`](.github/workflows/update.yml)) fetches the files and checks them before they replace anything, so a broken file never takes the place of a good one. [`meta.json`](meta.json) says when the copy here was made, and the history of this repository is the history of the data.
 
 ## Found a mistake?
 
