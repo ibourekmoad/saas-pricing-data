@@ -24,6 +24,8 @@ https://getsaaswatcher.com/data/prices.csv
 https://getsaaswatcher.com/data/price-changes.csv
 ```
 
+The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price changes): [SaaS Prices and Price Changes, 500+ Tools](https://www.kaggle.com/datasets/moadibourek/saas-prices-and-price-changes-500-tools).
+
 ## Read this before you use the numbers
 
 - **A price is as old as its reading.** `read_on` is the day a price was read and `read_from` says where. `vendor page` is our own reading of the live page. `archived page` is a copy of that page kept by the Internet Archive. In this copy most rows come from archived copies, and some of those are more than a year old. Filter on `read_on` when you need current prices.
