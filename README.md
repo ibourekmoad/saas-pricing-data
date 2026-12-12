@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-The prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, from [SaaS Price Watcher](https://getsaaswatcher.com/). This copy: 12 December 2026.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 331 SaaS tools and 126 recorded price changes, each with its date and its source, as one fixed copy of 4 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are newer: 12 December 2026.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -16,8 +16,8 @@ On this page: [the files](#the-files) · [every tool](#every-tool) · [every cat
 
 | File | What it holds |
 |---|---|
-| [`prices.csv`](prices.csv) | The latest price we hold for every plan: one row per plan and billing period, with the day it was read (4,151 rows). |
-| [`price-changes.csv`](price-changes.csv) | Every price change: one row per plan and billing period that moved, with the day and the link of both readings (162 rows). |
+| [`prices.csv`](prices.csv) | The price we held for every plan on 4 December 2026: one row per plan and billing period, with the day it was read (2,114 rows). |
+| [`price-changes.csv`](price-changes.csv) | Every price change recorded up to that day: one row per plan and billing period that moved, with the day and the link of both readings (126 rows). |
 | [`meta.json`](meta.json) | When the files were made and how many rows they hold. |
 
 Direct links, for a script or a spreadsheet:
@@ -830,7 +830,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 
 ## Read this before you use the numbers
 
-- **A price is as old as its reading.** `read_on` is the day a price was read and `read_from` says where. `vendor page` is our own reading of the live page. `archived page` is a copy of that page kept by the Internet Archive, and can be more than a year old. Filter on `read_on` when you need current prices.
+- **A price is as old as its reading.** `read_on` is the day a price was read and `read_from` says where. `vendor page` is our own reading of the live page. `archived page` is a copy of that page kept by the Internet Archive, and can be more than a year old. In these files most rows come from archived copies. Filter on `read_on` when you need current prices.
 - **A change happened between two readings.** We know the price was one figure on `seen_before` and another on `seen_after`. When those two days are far apart, the change happened somewhere in between, and we do not know the day.
 - **List prices only.** The files hold what the vendor's public page prints. No discounts, no negotiated prices, nothing from behind a login.
 - **No currency conversion.** A price stays in the currency the vendor prints. We never convert, and we never compare prices across currencies.
@@ -873,9 +873,9 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | `old_amount`, `new_amount` | The two prices as numbers. Empty when a price is not one plain figure. |
 | `currency` | The currency of both amounts. |
 | `pct_change` | The change in percent. Negative for a decrease. |
-| `seen_before` | The day of the earlier reading (UTC). |
+| `seen_before` | The day of the earlier reading (UTC). Empty when the earlier reading was our own previous reading of the page. |
 | `seen_after` | The day of the later reading (UTC). |
-| `source_before`, `source_after` | The page as it was read on those two days: an archived copy on web.archive.org, or the vendor's live page. `source_before` is empty when the earlier reading was our own. |
+| `source_before`, `source_after` | The page as it was read on those two days: an archived copy on web.archive.org, or the vendor's live page. |
 | `page_url` | The tool's page on SaaS Price Watcher. |
 
 ## How the data is made
@@ -886,11 +886,11 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The files here were made on the day at the top of this page. [`meta.json`](meta.json) has the exact time.
+The data files are a fixed copy of 4 December 2026 and do not change. The tables of tools and categories on this page are of 12 December 2026. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
-Please [open an issue](https://github.com/ibourekmoad/saas-pricing-data/issues). We fix a wrong price at the source, so the fix reaches the site and these files together.
+Please [open an issue](https://github.com/ibourekmoad/saas-pricing-data/issues). We fix a wrong price on the site. The files here stay as they are.
 
 ## Licence
 
