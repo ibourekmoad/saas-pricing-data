@@ -10,5 +10,8 @@
   "price_changes": 162,
   "price_increases": 138,
   "price_decreases": 24,
-  "tools_with_a_price_change": 62
+  "tools_with_a_price_change": 62,
+  "corrections": [
+    "prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same."
+  ]
 }

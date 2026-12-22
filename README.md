@@ -916,11 +916,11 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and do not change. The tables of tools and categories on this page are of 22 December 2026. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 22 December 2026. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
-Please [open an issue](https://github.com/ibourekmoad/saas-pricing-data/issues). We fix a wrong price on the site. The files here stay as they are.
+Please [open an issue](https://github.com/ibourekmoad/saas-pricing-data/issues). We fix a wrong price on the site. The prices in the files here stay as they are.
 
 ## Licence
 
