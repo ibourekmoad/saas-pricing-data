@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 25 December 2026.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 26 December 2026.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -117,7 +117,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Carrd](https://getsaaswatcher.com/tools/carrd/) | Website Builders | $9/yr | 2026-12-05 |
 | [Castos](https://getsaaswatcher.com/tools/castos/) | Podcast Tools | $190/yr | 2026-12-11 |
 | [Celerant](https://getsaaswatcher.com/tools/celerant/) | Retail & POS | $125/mo | 2026-12-19 |
-| [Celoxis](https://getsaaswatcher.com/tools/celoxis/) | PMO & Portfolio | $10/user/mo | 2026-12-23 |
+| [Celoxis](https://getsaaswatcher.com/tools/celoxis/) | PMO & Portfolio | $10/user/mo | 2026-12-25 |
 | [Centage](https://getsaaswatcher.com/tools/centage/) | Financial Planning | from $699/mo | 2026-12-05 |
 | [Challengermode](https://getsaaswatcher.com/tools/challengermode/) | Gaming & Streaming | from €149/mo | 2026-12-05 |
 | [Channeltivity](https://getsaaswatcher.com/tools/channeltivity/) | Partner Marketing | $1,899/mo | 2025-12-11 (archived page) |
@@ -136,7 +136,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [ClearBooks](https://getsaaswatcher.com/tools/clearbooks/) | Accounting | £5/mo | 2026-12-17 |
 | [Clearscope](https://getsaaswatcher.com/tools/clearscope/) | SEO | $129/mo | 2026-12-09 |
 | [Clerky](https://getsaaswatcher.com/tools/clerky/) | Equity & Startup Ops | $427 one-time | 2026-12-05 |
-| [ClickFunnels](https://getsaaswatcher.com/tools/clickfunnels/) | Funnel & Landing Page Builders | $81/mo | 2024-06-15 (archived page) |
+| [ClickFunnels](https://getsaaswatcher.com/tools/clickfunnels/) | Funnel & Landing Page Builders | $81/mo | 2026-12-21 (archived page) |
 | [ClickHouse](https://getsaaswatcher.com/tools/clickhouse/) | Data Warehouse | not printed | 2026-12-19 |
 | [ClickUp](https://getsaaswatcher.com/tools/clickup/) | Project Management | $9/user/mo | 2026-12-13 |
 | [ClientSuccess](https://getsaaswatcher.com/tools/clientsuccess/) | Customer Success | Contact sales | 2026-12-23 |
@@ -264,7 +264,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Google Speech](https://getsaaswatcher.com/tools/google-speech/) | Voice & Speech AI | not printed | 2026-12-23 |
 | [Google Workspace](https://getsaaswatcher.com/tools/google-workspace/) | Collaboration & Productivity | $7/user/mo | 2026-12-20 |
 | [Gorgias](https://getsaaswatcher.com/tools/gorgias/) | Help Desk Software | $10/mo | 2026-12-22 |
-| [GoSquared](https://getsaaswatcher.com/tools/gosquared/) | Heatmap & Session Analytics | £9/mo | 2026-12-05 |
+| [GoSquared](https://getsaaswatcher.com/tools/gosquared/) | Heatmap & Session Analytics | $9/mo | 2026-12-25 |
 | [GovTribe](https://getsaaswatcher.com/tools/govtribe/) | Government Contracting | $1,200/user/yr | 2026-12-23 |
 | [Grade.us](https://getsaaswatcher.com/tools/grade-us/) | Reviews & Feedback | $99/mo | 2026-12-05 |
 | [Grammarly](https://getsaaswatcher.com/tools/grammarly/) | AI Writing | $12/mo | 2026-12-19 |
@@ -288,7 +288,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Hiveage](https://getsaaswatcher.com/tools/hiveage/) | Billing & Payments | $16/mo | 2026-12-05 |
 | [Hivebrite](https://getsaaswatcher.com/tools/hivebrite/) | Community Platforms | from $8,000/yr | 2026-12-23 |
 | [Hiver](https://getsaaswatcher.com/tools/hiver/) | Help Desk Software | $25/user/mo | 2026-12-25 |
-| [Hostinger](https://getsaaswatcher.com/tools/hostinger/) | Web Hosting & Domains | $10.99/mo | 2026-12-23 |
+| [Hostinger](https://getsaaswatcher.com/tools/hostinger/) | Web Hosting & Domains | $10.99/mo | 2026-12-25 |
 | [Housecall Pro](https://getsaaswatcher.com/tools/housecall-pro/) | Field Service | $59/mo | 2026-12-21 |
 | [HubSpot](https://getsaaswatcher.com/tools/hubspot/) | CRM | $20/user/mo | 2026-12-23 |
 | [Hugging Face](https://getsaaswatcher.com/tools/hugging-face/) | AI & ML Platforms | $9/mo | 2026-12-17 |
@@ -496,7 +496,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [ProWritingAid](https://getsaaswatcher.com/tools/prowritingaid/) | AI Writing | $10/mo | 2026-12-21 |
 | [PRTG](https://getsaaswatcher.com/tools/prtg/) | Monitoring & Observability | $200/mo | 2026-12-09 |
 | [PublishDrive](https://getsaaswatcher.com/tools/publishdrive/) | Ebook & Audiobook Publishing | $10.49/mo | 2026-12-23 |
-| [Pulley](https://getsaaswatcher.com/tools/pulley/) | Equity & Startup Ops | $1,200/yr | 2026-11-12 (archived page) |
+| [Pulley](https://getsaaswatcher.com/tools/pulley/) | Equity & Startup Ops | $1,200/yr | 2026-12-06 (archived page) |
 | [Pulumi](https://getsaaswatcher.com/tools/pulumi/) | DevOps & CI/CD | $40/mo | 2026-12-25 |
 | [PushPress](https://getsaaswatcher.com/tools/pushpress/) | Gym & Fitness | $159/mo | 2026-12-23 |
 | [Puzzle](https://getsaaswatcher.com/tools/puzzle/) | Finance & Accounting | $30/mo | 2026-12-04 |
@@ -664,7 +664,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [UXPin](https://getsaaswatcher.com/tools/uxpin/) | Brand Assets | $29/user/mo | 2026-12-13 |
 | [Vectornator](https://getsaaswatcher.com/tools/vectornator/) | Creative Tools | $8/mo | 2026-12-25 |
 | [Velocity Global](https://getsaaswatcher.com/tools/velocity-global/) | Remote Work & Global Payroll | $399/employee/mo | 2026-12-17 |
-| [Vercel](https://getsaaswatcher.com/tools/vercel/) | Dev Tools | $20/mo | 2026-12-23 |
+| [Vercel](https://getsaaswatcher.com/tools/vercel/) | Dev Tools | $20/mo | 2026-12-25 |
 | [Vimeo](https://getsaaswatcher.com/tools/vimeo/) | Webinars & Courses | $9/mo | 2026-12-23 |
 | [VisualCV](https://getsaaswatcher.com/tools/visualcv/) | Resume & Career | $16/mo | 2026-12-19 |
 | [Volusion](https://getsaaswatcher.com/tools/volusion/) | Ecommerce | $35/mo | 2026-12-05 |
@@ -803,7 +803,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Government Contracting](https://getsaaswatcher.com/prices/government-contracting/) | 1 | $1,200/user/yr (GovTribe) | 2026-12-23 |
 | [Gym & Fitness](https://getsaaswatcher.com/prices/fitness-gym-extended/) | 2 | $119/mo (TeamUp) | 2026-12-25 |
 | [Healthcare Practice](https://getsaaswatcher.com/prices/healthcare-practice/) | 4 | $49/mo (SimplePractice) | 2026-12-23 |
-| [Heatmap & Session Analytics](https://getsaaswatcher.com/prices/analytics-heatmap-session/) | 6 | $200/yr (Simple Analytics) | 2026-12-25 |
+| [Heatmap & Session Analytics](https://getsaaswatcher.com/prices/analytics-heatmap-session/) | 6 | $9/mo (GoSquared) | 2026-12-25 |
 | [Help Desk Software](https://getsaaswatcher.com/prices/helpdesk/) | 17 | $7/user/mo (Zoho Desk) | 2026-12-13 |
 | [HR & Payroll](https://getsaaswatcher.com/prices/hr-payroll/) | 7 | $8/employee/mo (Justworks) | 2026-12-21 |
 | [Integration & Automation](https://getsaaswatcher.com/prices/integration-ipaas/) | 1 | from $19.99/mo (Zapier) | 2026-12-19 |
@@ -927,7 +927,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 25 December 2026. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 26 December 2026. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
