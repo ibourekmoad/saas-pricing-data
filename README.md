@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 27 December 2026.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 28 December 2026.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -400,7 +400,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [MindMeister](https://getsaaswatcher.com/tools/mindmeister/) | Diagramming | $6.50/user/mo | 2026-12-23 |
 | [MindNode](https://getsaaswatcher.com/tools/mindnode/) | Diagramming | $24.99/yr | 2026-12-21 |
 | [Mindomo](https://getsaaswatcher.com/tools/mindomo/) | Diagramming | $7/mo | 2026-12-23 |
-| [Miro](https://getsaaswatcher.com/tools/miro/) | Design Collaboration | $8/user/mo | 2026-12-19 |
+| [Miro](https://getsaaswatcher.com/tools/miro/) | Design Collaboration | $8/user/mo | 2026-12-27 |
 | [Mixmax](https://getsaaswatcher.com/tools/mixmax/) | Outbound Sales | $29/user/mo | 2026-12-23 |
 | [MockFlow](https://getsaaswatcher.com/tools/mockflow/) | UX & Wireframing | $9/editor/mo | 2026-12-23 |
 | [Mojo Helpdesk](https://getsaaswatcher.com/tools/mojo-helpdesk/) | Ticketing | $14/user/mo | 2026-12-23 |
@@ -927,7 +927,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 27 December 2026. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 28 December 2026. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
