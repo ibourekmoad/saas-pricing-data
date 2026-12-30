@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 29 December 2026.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 30 December 2026.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -77,7 +77,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Better Proposals](https://getsaaswatcher.com/tools/better-proposals/) | Contracts & eSign | $13/mo | 2026-12-17 |
 | [Bettermode](https://getsaaswatcher.com/tools/bettermode/) | Community Platforms | $149/mo | 2026-12-05 |
 | [Betterworks](https://getsaaswatcher.com/tools/betterworks/) | Goals & Performance | $8/user/mo | 2026-12-23 |
-| [Bidsketch](https://getsaaswatcher.com/tools/bidsketch/) | Proposals & Quoting | $15/mo | 2026-12-11 |
+| [Bidsketch](https://getsaaswatcher.com/tools/bidsketch/) | Proposals & Quoting | $15/mo | 2026-12-27 |
 | [BigCommerce](https://getsaaswatcher.com/tools/bigcommerce/) | Ecommerce | $29/mo | 2026-12-17 |
 | [BigQuery](https://getsaaswatcher.com/tools/bigquery/) | Data Warehouse & BI | not printed | 2026-12-17 |
 | [Bitbucket](https://getsaaswatcher.com/tools/bitbucket/) | Dev Tools | $3.65/user/mo | 2026-12-17 |
@@ -927,7 +927,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 29 December 2026. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 30 December 2026. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
