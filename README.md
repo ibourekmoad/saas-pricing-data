@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 31 December 2026.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 1 January 2027.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -116,7 +116,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Canva](https://getsaaswatcher.com/tools/canva/) | Design Collaboration | $144/yr | 2026-12-29 |
 | [Carrd](https://getsaaswatcher.com/tools/carrd/) | Website Builders | $9/yr | 2026-12-05 |
 | [Castos](https://getsaaswatcher.com/tools/castos/) | Podcast Tools | $190/yr | 2026-12-27 |
-| [Celerant](https://getsaaswatcher.com/tools/celerant/) | Retail & POS | $125/mo | 2026-12-19 |
+| [Celerant](https://getsaaswatcher.com/tools/celerant/) | Retail & POS | $95/store/mo + $400 onboarding, paid once | 2026-12-31 |
 | [Celoxis](https://getsaaswatcher.com/tools/celoxis/) | PMO & Portfolio | $10/user/mo | 2026-12-25 |
 | [Centage](https://getsaaswatcher.com/tools/centage/) | Financial Planning | from $699/mo | 2026-12-05 |
 | [Challengermode](https://getsaaswatcher.com/tools/challengermode/) | Gaming & Streaming | from €149/mo | 2026-12-05 |
@@ -927,7 +927,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 31 December 2026. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 1 January 2027. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
