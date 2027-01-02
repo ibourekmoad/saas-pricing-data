@@ -1,6 +1,6 @@
 # SaaS pricing data
 
-Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 1 January 2027.
+Open data from [SaaS Price Watcher](https://getsaaswatcher.com/): the prices of 642 SaaS tools and 162 recorded price changes, each with its date and its source, as one fixed copy of 12 December 2026. The tables of [every tool](#every-tool) and [every category](#every-category) on this page are of 2 January 2027.
 
 - [SaaS Price Watcher](https://getsaaswatcher.com/): the site
 - [All tools](https://getsaaswatcher.com/tools/)
@@ -40,26 +40,26 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Accelevents](https://getsaaswatcher.com/tools/accelevents/) | Events & Conferences | from $13,500/yr | 2026-12-23 |
 | [accessiBe](https://getsaaswatcher.com/tools/accessibe/) | Accessibility & Localization | $490/yr | 2026-12-29 |
 | [AccuRanker](https://getsaaswatcher.com/tools/accuranker/) | SEO | $269/mo | 2026-12-31 |
-| [ActiveCampaign](https://getsaaswatcher.com/tools/activecampaign/) | Email Marketing | from $15/mo | 2026-12-04 |
+| [ActiveCampaign](https://getsaaswatcher.com/tools/activecampaign/) | Email Marketing | from $15/mo | 2027-01-02 |
 | [Adalo](https://getsaaswatcher.com/tools/adalo/) | No-Code App Builders | $52/mo | 2026-12-23 |
 | [AdEspresso](https://getsaaswatcher.com/tools/adespresso/) | Ad Analytics | $49/mo | 2026-12-04 |
 | [Agorapulse](https://getsaaswatcher.com/tools/agorapulse/) | Social Media Management | $79/user/mo | 2026-12-19 |
-| [Ahrefs](https://getsaaswatcher.com/tools/ahrefs/) | SEO | $29/mo | 2026-12-29 |
+| [Ahrefs](https://getsaaswatcher.com/tools/ahrefs/) | SEO | $29/mo | 2027-01-02 |
 | [Aircall](https://getsaaswatcher.com/tools/aircall/) | Contact Center & VoIP | $30/license/mo | 2026-12-13 |
 | [Airtable](https://getsaaswatcher.com/tools/airtable/) | Project Management | $20/user/mo | 2026-12-23 |
 | [Akita](https://getsaaswatcher.com/tools/akita/) | Customer Success | $49/mo | 2026-12-05 |
 | [ALLDATA](https://getsaaswatcher.com/tools/alldata/) | Auto & Dealer | $209/mo | 2026-12-17 |
 | [amoCRM](https://getsaaswatcher.com/tools/amocrm/) | CRM | $25/user/mo | 2026-12-17 |
 | [Anyword](https://getsaaswatcher.com/tools/anyword/) | AI Writing | $39/mo | 2026-12-04 |
-| [Apify](https://getsaaswatcher.com/tools/apify/) | Web Scraping | $17/mo | 2026-12-25 |
+| [Apify](https://getsaaswatcher.com/tools/apify/) | Web Scraping | $17/mo | 2027-01-02 |
 | [Appsmith](https://getsaaswatcher.com/tools/appsmith/) | No-Code Databases | $15/user/mo | 2026-12-19 |
-| [Apptivo](https://getsaaswatcher.com/tools/apptivo/) | CRM | $15/user/mo | 2026-12-13 |
+| [Apptivo](https://getsaaswatcher.com/tools/apptivo/) | CRM | $15/user/mo | 2027-01-02 |
 | [Appy Pie](https://getsaaswatcher.com/tools/appy-pie/) | No-Code App Builders | $13/mo | 2026-12-27 |
-| [Asana](https://getsaaswatcher.com/tools/asana/) | Project Management | $10.99/user/mo | 2026-12-23 |
+| [Asana](https://getsaaswatcher.com/tools/asana/) | Project Management | $10.99/user/mo | 2027-01-02 |
 | [Auctria](https://getsaaswatcher.com/tools/auctria/) | Nonprofit Fundraising | $375/yr | 2026-12-25 |
 | [Auth0](https://getsaaswatcher.com/tools/auth0/) | Developer & API Tools | $385/yr | 2026-12-23 |
 | [Avail](https://getsaaswatcher.com/tools/avail/) | Real Estate | $9/unit/mo | 2026-12-31 |
-| [Awario](https://getsaaswatcher.com/tools/awario/) | Brand Monitoring & PR | $29/mo | 2026-12-09 |
+| [Awario](https://getsaaswatcher.com/tools/awario/) | Brand Monitoring & PR | $29/mo | 2027-01-02 |
 | [AWeber](https://getsaaswatcher.com/tools/aweber/) | Email Marketing | $12.50/mo | 2026-12-17 |
 | [Awin](https://getsaaswatcher.com/tools/awin/) | Affiliate Management | $99/mo | 2026-12-19 |
 | [Axure](https://getsaaswatcher.com/tools/axure/) | UX & Wireframing | $29/user/mo | 2026-12-23 |
@@ -70,15 +70,15 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Basecamp](https://getsaaswatcher.com/tools/basecamp/) | Project Management | $29/mo | 2026-12-29 |
 | [Baserow](https://getsaaswatcher.com/tools/baserow/) | No-Code Databases | $10/user/mo | 2026-12-19 |
 | [Bear](https://getsaaswatcher.com/tools/bear/) | Notes, Writing & Ideation | $39.99/yr | 2026-12-09 |
-| [beehiiv](https://getsaaswatcher.com/tools/beehiiv/) | Email Marketing | $49/mo | 2026-12-23 |
+| [beehiiv](https://getsaaswatcher.com/tools/beehiiv/) | Email Marketing | $49/mo | 2027-01-02 |
 | [BeFunky](https://getsaaswatcher.com/tools/befunky/) | Design & Photo Editing | $6.99/mo | 2026-12-13 |
 | [Bench](https://getsaaswatcher.com/tools/bench/) | Accounting | $1,910/yr | 2026-12-09 |
 | [Benchmark](https://getsaaswatcher.com/tools/benchmark/) | Email Marketing | $10/mo | 2026-12-31 |
-| [Better Proposals](https://getsaaswatcher.com/tools/better-proposals/) | Contracts & eSign | $13/mo | 2026-12-17 |
+| [Better Proposals](https://getsaaswatcher.com/tools/better-proposals/) | Contracts & eSign | $13/mo | 2027-01-02 |
 | [Bettermode](https://getsaaswatcher.com/tools/bettermode/) | Community Platforms | $149/mo | 2026-12-05 |
 | [Betterworks](https://getsaaswatcher.com/tools/betterworks/) | Goals & Performance | $8/user/mo | 2026-12-23 |
 | [Bidsketch](https://getsaaswatcher.com/tools/bidsketch/) | Proposals & Quoting | $15/mo | 2026-12-27 |
-| [BigCommerce](https://getsaaswatcher.com/tools/bigcommerce/) | Ecommerce | $29/mo | 2026-12-17 |
+| [BigCommerce](https://getsaaswatcher.com/tools/bigcommerce/) | Ecommerce | $29/mo | 2027-01-02 |
 | [BigQuery](https://getsaaswatcher.com/tools/bigquery/) | Data Warehouse & BI | not printed | 2026-12-17 |
 | [Bitbucket](https://getsaaswatcher.com/tools/bitbucket/) | Dev Tools | $3.65/user/mo | 2026-12-17 |
 | [Bitdefender](https://getsaaswatcher.com/tools/bitdefender/) | Cybersecurity | $324.99/yr | 2026-12-27 |
@@ -92,7 +92,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Bonsai](https://getsaaswatcher.com/tools/bonsai/) | Accounting | $9/user/mo | 2026-12-04 |
 | [Bonusly](https://getsaaswatcher.com/tools/bonusly/) | Employee Recognition | $50/user/yr | 2026-12-29 |
 | [Brain.fm](https://getsaaswatcher.com/tools/brain-fm/) | Productivity & Focus | $99.99/yr | 2026-12-11 |
-| [BrandMentions](https://getsaaswatcher.com/tools/brandmentions/) | Brand Monitoring & PR | $79/mo | 2026-12-17 |
+| [BrandMentions](https://getsaaswatcher.com/tools/brandmentions/) | Brand Monitoring & PR | $79/mo | 2027-01-02 |
 | [Breakcold](https://getsaaswatcher.com/tools/breakcold/) | CRM | $49/user/mo | 2026-12-08 |
 | [Breeze](https://getsaaswatcher.com/tools/breeze/) | Nonprofit & Membership | $72/mo | 2026-12-05 |
 | [Breezy HR](https://getsaaswatcher.com/tools/breezy-hr/) | HR & Payroll | $157/mo | 2026-12-05 |
@@ -102,7 +102,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Bubble](https://getsaaswatcher.com/tools/bubble/) | No-Code App Builders | $32/mo | 2026-12-11 |
 | [Budibase](https://getsaaswatcher.com/tools/budibase/) | No-Code Databases | from $299/mo | 2026-12-15 |
 | [Buffer](https://getsaaswatcher.com/tools/buffer/) | Social Media Management | $5/channel/mo | 2026-12-21 |
-| [Builderall](https://getsaaswatcher.com/tools/builderall/) | Funnel & Landing Page Builders | $12.75/mo | 2026-12-13 |
+| [Builderall](https://getsaaswatcher.com/tools/builderall/) | Funnel & Landing Page Builders | $12.75/mo | 2027-01-02 |
 | [Buildkite](https://getsaaswatcher.com/tools/buildkite/) | DevOps & CI/CD | $30/user/mo | 2026-12-13 |
 | [Buildxact](https://getsaaswatcher.com/tools/buildxact/) | Construction | $169/mo | 2026-12-29 |
 | [Bump.sh](https://getsaaswatcher.com/tools/bump/) | API Management | $50/mo | 2026-12-05 |
@@ -113,7 +113,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Calendly](https://getsaaswatcher.com/tools/calendly/) | Scheduling & Booking | $10/user/mo | 2026-12-27 |
 | [Campaign Monitor](https://getsaaswatcher.com/tools/campaign-monitor/) | Email Marketing | $11/mo | 2024-05-02 (archived page) |
 | [Canny](https://getsaaswatcher.com/tools/canny/) | Reviews & Feedback | $79/mo | 2026-12-05 |
-| [Canva](https://getsaaswatcher.com/tools/canva/) | Design Collaboration | $144/yr | 2026-12-29 |
+| [Canva](https://getsaaswatcher.com/tools/canva/) | Design Collaboration | $144/yr | 2027-01-02 |
 | [Carrd](https://getsaaswatcher.com/tools/carrd/) | Website Builders | $9/yr | 2026-12-05 |
 | [Castos](https://getsaaswatcher.com/tools/castos/) | Podcast Tools | $190/yr | 2026-12-27 |
 | [Celerant](https://getsaaswatcher.com/tools/celerant/) | Retail & POS | $95/store/mo + $400 onboarding, paid once | 2026-12-31 |
@@ -134,22 +134,22 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Cirrus Insight](https://getsaaswatcher.com/tools/cirrus-insight/) | Outbound Sales | not printed | 2026-12-27 |
 | [Clay](https://getsaaswatcher.com/tools/clay/) | Sales Engagement | $50/mo | 2026-12-23 |
 | [ClearBooks](https://getsaaswatcher.com/tools/clearbooks/) | Accounting | £5/mo | 2026-12-17 |
-| [Clearscope](https://getsaaswatcher.com/tools/clearscope/) | SEO | $129/mo | 2026-12-09 |
+| [Clearscope](https://getsaaswatcher.com/tools/clearscope/) | SEO | $129/mo | 2027-01-02 |
 | [Clerky](https://getsaaswatcher.com/tools/clerky/) | Equity & Startup Ops | $427 one-time | 2026-12-05 |
 | [ClickFunnels](https://getsaaswatcher.com/tools/clickfunnels/) | Funnel & Landing Page Builders | $81/mo | 2026-12-21 (archived page) |
 | [ClickHouse](https://getsaaswatcher.com/tools/clickhouse/) | Data Warehouse | not printed | 2026-12-19 |
-| [ClickUp](https://getsaaswatcher.com/tools/clickup/) | Project Management | $9/user/mo | 2026-12-13 |
+| [ClickUp](https://getsaaswatcher.com/tools/clickup/) | Project Management | $9/user/mo | 2027-01-02 |
 | [ClientSuccess](https://getsaaswatcher.com/tools/clientsuccess/) | Customer Success | Contact sales | 2026-12-23 |
-| [Clockify](https://getsaaswatcher.com/tools/clockify/) | Time Tracking & Resource Planning | $3.99/user/mo | 2026-12-21 |
+| [Clockify](https://getsaaswatcher.com/tools/clockify/) | Time Tracking & Resource Planning | $3.99/user/mo | 2027-01-02 |
 | [Close](https://getsaaswatcher.com/tools/close/) | CRM | $9/mo | 2026-12-29 |
 | [Cloudinary](https://getsaaswatcher.com/tools/cloudinary/) | CDN & Media Optimization | $89/mo | 2026-12-21 |
 | [CloudTalk](https://getsaaswatcher.com/tools/cloudtalk/) | Contact Center & VoIP | $25/user/mo | 2026-12-23 |
 | [Coda](https://getsaaswatcher.com/tools/coda/) | Collaboration & Productivity | $12/Doc Maker/mo | 2026-12-13 |
-| [Codecademy](https://getsaaswatcher.com/tools/codecademy/) | Learning Platforms | $14.99/mo | 2026-12-23 |
+| [Codecademy](https://getsaaswatcher.com/tools/codecademy/) | Learning Platforms | $14.99/mo | 2027-01-02 |
 | [Coefficient](https://getsaaswatcher.com/tools/coefficient/) | No-Code Databases | $49/mo | 2026-12-25 |
 | [Coggle](https://getsaaswatcher.com/tools/coggle/) | Diagramming | $5/mo | 2026-12-23 |
 | [Cold Turkey](https://getsaaswatcher.com/tools/cold-turkey/) | Productivity & Focus | $45 one-time | 2026-12-11 |
-| [Comet](https://getsaaswatcher.com/tools/comet/) | AI & ML Platforms | $19/mo | 2026-12-29 |
+| [Comet](https://getsaaswatcher.com/tools/comet/) | AI & ML Platforms | $19/mo | 2027-01-02 |
 | [Commissions Inc](https://getsaaswatcher.com/tools/commissions-inc/) | CRM for Real Estate & Mortgage | Contact sales | 2024-09-12 (archived page) |
 | [ConfigCat](https://getsaaswatcher.com/tools/configcat/) | Feature Flags | $110/mo | 2026-12-23 |
 | [Confluence](https://getsaaswatcher.com/tools/confluence/) | Collaboration & Productivity | $5.78/user/mo | 2026-12-19 |
@@ -161,7 +161,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [ConvertFlow](https://getsaaswatcher.com/tools/convertflow/) | Funnel & Landing Page Builders | $25/mo | 2026-12-17 |
 | [Convertful](https://getsaaswatcher.com/tools/convertful/) | Email Marketing | $7/mo | 2026-12-11 |
 | [Cookiebot](https://getsaaswatcher.com/tools/cookiebot/) | Data Privacy & Governance | $9/domain/mo | 2026-12-19 |
-| [CookieYes](https://getsaaswatcher.com/tools/cookieyes/) | Data Privacy & Governance | $100/domain/yr | 2026-12-29 |
+| [CookieYes](https://getsaaswatcher.com/tools/cookieyes/) | Data Privacy & Governance | $100/domain/yr | 2027-01-02 |
 | [Copper](https://getsaaswatcher.com/tools/copper/) | CRM | $23/user/mo | 2026-12-31 |
 | [Copy.ai](https://getsaaswatcher.com/tools/copy-ai/) | AI Writing | $24/mo | 2026-12-15 |
 | [Coralogix](https://getsaaswatcher.com/tools/coralogix/) | Observability | not printed | 2026-12-23 |
@@ -170,7 +170,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [CrashPlan](https://getsaaswatcher.com/tools/crashplan/) | Cloud Storage & Backup | $7.33/user/mo | 2026-12-15 |
 | [Crazy Egg](https://getsaaswatcher.com/tools/crazy-egg/) | Analytics | $29/mo | 2026-12-19 |
 | [Crisp](https://getsaaswatcher.com/tools/crisp/) | Help Desk Software | $45/workspace/mo | 2026-12-09 |
-| [CrossLink](https://getsaaswatcher.com/tools/crosslink/) | Accounting Firm | $999 per tax year | 2026-12-04 |
+| [CrossLink](https://getsaaswatcher.com/tools/crosslink/) | Accounting Firm | $1,795 per tax year | 2027-01-02 |
 | [Crunchy Data](https://getsaaswatcher.com/tools/crunchy-data/) | Database & Data Platforms | $9/mo | 2026-12-05 |
 | [Customer.io](https://getsaaswatcher.com/tools/customer-io/) | Email Marketing | from $1,000/mo | 2026-12-17 |
 | [Daily](https://getsaaswatcher.com/tools/daily/) | Video Calls | not printed | 2026-12-22 |
@@ -178,7 +178,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [DataRobot](https://getsaaswatcher.com/tools/datarobot/) | AI & ML Platforms | Contact sales | 2023-03-17 (archived page) |
 | [dbt](https://getsaaswatcher.com/tools/dbt/) | Analytics Engineering | $100/user/mo | 2026-12-25 |
 | [Deel](https://getsaaswatcher.com/tools/deel/) | HR & Payroll | from $49/contractor/mo | 2026-12-27 |
-| [Deskpro](https://getsaaswatcher.com/tools/deskpro/) | Help Desk Software | $39/user/mo | 2026-12-23 |
+| [Deskpro](https://getsaaswatcher.com/tools/deskpro/) | Help Desk Software | $39/user/mo | 2027-01-02 |
 | [Diffbot](https://getsaaswatcher.com/tools/diffbot/) | Web Scraping | $299/mo | 2026-12-13 |
 | [Digication](https://getsaaswatcher.com/tools/digication/) | Education & LMS | $30/user/yr | 2026-12-27 |
 | [Discourse](https://getsaaswatcher.com/tools/discourse/) | Community Platforms | $100/mo | 2026-12-17 |
@@ -190,7 +190,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Drake Software](https://getsaaswatcher.com/tools/drake-software/) | Accounting Firm | $299.99 one-time | 2026-12-05 |
 | [Dreamdata](https://getsaaswatcher.com/tools/dreamdata/) | Content Intelligence | Free plan | 2026-12-23 |
 | [DreamHost](https://getsaaswatcher.com/tools/dreamhost/) | Web Hosting & Domains | $10.99/mo | 2026-12-25 |
-| [Dropbox](https://getsaaswatcher.com/tools/dropbox/) | Cloud Storage & Backup | $9.99/mo | 2026-12-31 |
+| [Dropbox](https://getsaaswatcher.com/tools/dropbox/) | Cloud Storage & Backup | $9.99/mo | 2027-01-02 |
 | [Dryrun](https://getsaaswatcher.com/tools/dryrun/) | Financial Planning | $1,788/yr | 2026-03-31 (archived page) |
 | [Duda](https://getsaaswatcher.com/tools/duda/) | Website Builders | $19/account/mo | 2026-12-23 |
 | [Due](https://getsaaswatcher.com/tools/due/) | Billing & Payments | $10/mo | 2026-12-05 |
@@ -237,7 +237,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Framer](https://getsaaswatcher.com/tools/framer/) | Website Builders | $10/mo | 2026-12-13 |
 | [FreeAgent](https://getsaaswatcher.com/tools/freeagent/) | Accounting | not printed | no date |
 | [Freedom](https://getsaaswatcher.com/tools/freedom/) | Productivity & Focus | $3.33/mo | 2026-12-11 |
-| [Freepik](https://getsaaswatcher.com/tools/freepik/) | Design & Stock Assets | $14.50/mo | 2026-12-29 |
+| [Freepik](https://getsaaswatcher.com/tools/freepik/) | Design & Stock Assets | $14.50/mo | 2027-01-02 |
 | [FreshBooks](https://getsaaswatcher.com/tools/freshbooks/) | Accounting | $23/mo | 2026-12-19 |
 | [Freshdesk](https://getsaaswatcher.com/tools/freshdesk/) | Help Desk Software | $19/user/mo | 2026-12-05 |
 | [Freshpaint](https://getsaaswatcher.com/tools/freshpaint/) | Customer Data & Search | Contact sales | 2026-12-13 |
@@ -247,11 +247,11 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Gamify](https://getsaaswatcher.com/tools/gamify/) | Partner Marketing | $5,000 one-time | 2026-09-10 (archived page) |
 | [GanttPRO](https://getsaaswatcher.com/tools/ganttpro/) | Project Management | $7/user/mo | 2026-12-19 |
 | [Gatekeeper](https://getsaaswatcher.com/tools/gatekeeper/) | Contract Lifecycle | Contact sales | 2026-12-08 |
-| [GatherUp](https://getsaaswatcher.com/tools/gatherup/) | Reviews & Feedback | $60/location/mo | 2026-12-17 |
+| [GatherUp](https://getsaaswatcher.com/tools/gatherup/) | Reviews & Feedback | $60/location/mo | 2027-01-02 |
 | [Geckoboard](https://getsaaswatcher.com/tools/geckoboard/) | Data Visualization | from $79/mo | 2026-12-13 |
 | [Genesys](https://getsaaswatcher.com/tools/genesys/) | Contact Center & VoIP | $75/user/mo | 2026-12-27 |
 | [Genially](https://getsaaswatcher.com/tools/genially/) | Presentations | €6/mo | 2026-12-11 |
-| [GetResponse](https://getsaaswatcher.com/tools/getresponse/) | Email Marketing | $15.58/mo | 2026-12-31 |
+| [GetResponse](https://getsaaswatcher.com/tools/getresponse/) | Email Marketing | $15.58/mo | 2027-01-02 |
 | [Ghost](https://getsaaswatcher.com/tools/ghost/) | Email Marketing | $15/mo | 2026-12-17 |
 | [Gist](https://getsaaswatcher.com/tools/gist/) | Help Desk Software | $19/mo | 2026-12-23 |
 | [GitHub](https://getsaaswatcher.com/tools/github/) | Dev Tools | $4/user/mo | 2026-12-19 |
@@ -279,7 +279,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Harvest](https://getsaaswatcher.com/tools/harvest/) | Time Tracking & Resource Planning | from $9/user/mo | 2026-12-23 |
 | [Hasura](https://getsaaswatcher.com/tools/hasura/) | Developer & API Tools | from $5/active model/mo | 2026-12-13 |
 | [Helium 10](https://getsaaswatcher.com/tools/helium-10/) | Amazon Seller Tools | $99/mo | 2026-12-25 |
-| [Help Scout](https://getsaaswatcher.com/tools/help-scout/) | Help Desk Software | $25/user/mo | 2026-12-29 |
+| [Help Scout](https://getsaaswatcher.com/tools/help-scout/) | Help Desk Software | $25/user/mo | 2027-01-02 |
 | [HelpDesk](https://getsaaswatcher.com/tools/helpdesk/) | Help Desk Software | $19/user/mo | 2026-12-31 |
 | [Heroku](https://getsaaswatcher.com/tools/heroku/) | Dev Tools | $5/mo | 2026-12-29 |
 | [Hexnode](https://getsaaswatcher.com/tools/hexnode/) | Endpoint & IT Management | $2.20/device/mo | 2026-12-31 |
@@ -290,13 +290,13 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Hiver](https://getsaaswatcher.com/tools/hiver/) | Help Desk Software | $25/user/mo | 2026-12-29 |
 | [Hostinger](https://getsaaswatcher.com/tools/hostinger/) | Web Hosting & Domains | $10.99/mo | 2026-12-25 |
 | [Housecall Pro](https://getsaaswatcher.com/tools/housecall-pro/) | Field Service | $59/mo | 2026-12-21 |
-| [HubSpot](https://getsaaswatcher.com/tools/hubspot/) | CRM | $20/user/mo | 2026-12-23 |
+| [HubSpot](https://getsaaswatcher.com/tools/hubspot/) | CRM | $20/user/mo | 2027-01-02 |
 | [Hugging Face](https://getsaaswatcher.com/tools/hugging-face/) | AI & ML Platforms | $9/mo | 2026-12-17 |
 | [Huly](https://getsaaswatcher.com/tools/huly/) | Roadmaps & PM | $19.99/mo | 2026-12-09 |
 | [Hunter](https://getsaaswatcher.com/tools/hunter/) | Sales Engagement | $34/mo | 2026-12-15 |
 | [Huntress](https://getsaaswatcher.com/tools/huntress/) | Enterprise Security | $8.99/endpoint/mo | 2026-12-31 |
 | [IceWarp](https://getsaaswatcher.com/tools/icewarp/) | Email Hosting | $1.35/user/mo | 2026-12-07 |
-| [iCloud](https://getsaaswatcher.com/tools/icloud/) | Cloud Storage & Backup | $0.99/mo | 2026-12-23 |
+| [iCloud](https://getsaaswatcher.com/tools/icloud/) | Cloud Storage & Backup | $0.99/mo | 2027-01-02 |
 | [iLovePDF](https://getsaaswatcher.com/tools/ilovepdf/) | RPA & Documents | $5/user/mo | 2026-12-23 |
 | [ImageKit](https://getsaaswatcher.com/tools/imagekit/) | CDN & Media Optimization | $9/mo | 2026-12-05 |
 | [imgix](https://getsaaswatcher.com/tools/imgix/) | CDN & Media Optimization | $250/yr | 2026-12-08 |
@@ -308,7 +308,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Infogram](https://getsaaswatcher.com/tools/infogram/) | Presentations | $19/mo | 2026-12-13 |
 | [Insightly](https://getsaaswatcher.com/tools/insightly/) | CRM | $29/user/mo | 2026-12-22 |
 | [Inspectlet](https://getsaaswatcher.com/tools/inspectlet/) | Heatmap & Session Analytics | $33/mo | 2026-12-13 |
-| [Instagantt](https://getsaaswatcher.com/tools/instagantt/) | Roadmaps & PM | $10/mo | 2026-12-09 |
+| [Instagantt](https://getsaaswatcher.com/tools/instagantt/) | Roadmaps & PM | $10/mo | 2027-01-02 |
 | [Instantly](https://getsaaswatcher.com/tools/instantly/) | Sales Engagement | $37.60/mo | 2026-12-25 |
 | [Instapage](https://getsaaswatcher.com/tools/instapage/) | Conversion & Personalization | $79/mo | 2026-12-05 |
 | [Intercom](https://getsaaswatcher.com/tools/intercom/) | Help Desk Software | $29/user/mo | 2026-11-13 (archived page) |
@@ -316,7 +316,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Invoicera](https://getsaaswatcher.com/tools/invoicera/) | Billing & Payments | $50/mo | 2026-12-17 |
 | [Issuu](https://getsaaswatcher.com/tools/issuu/) | Ebook & Audiobook Publishing | $21/mo | 2026-12-22 |
 | [Jamf](https://getsaaswatcher.com/tools/jamf/) | Endpoint & IT Management | from $4/device/mo | 2026-12-27 |
-| [Jane App](https://getsaaswatcher.com/tools/jane-app/) | Healthcare Practice | $59/mo | 2026-12-19 |
+| [Jane App](https://getsaaswatcher.com/tools/jane-app/) | Healthcare Practice | $59/mo | 2027-01-02 |
 | [Jasper](https://getsaaswatcher.com/tools/jasper/) | AI Writing | $59/user/mo | 2026-12-23 |
 | [Jimdo](https://getsaaswatcher.com/tools/jimdo/) | Website Builders | $11/mo | 2026-12-17 |
 | [Jira](https://getsaaswatcher.com/tools/jira/) | Project Management | $8.48/user/mo | 2026-12-21 |
@@ -342,7 +342,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Kit](https://getsaaswatcher.com/tools/kit/) | Email Marketing | $33/mo | 2026-12-23 |
 | [Kixie](https://getsaaswatcher.com/tools/kixie/) | Outbound Sales | $35/user/mo | 2023-06-09 (archived page) |
 | [Klaviyo](https://getsaaswatcher.com/tools/klaviyo/) | Email Marketing | $20/mo | 2026-12-25 |
-| [Klenty](https://getsaaswatcher.com/tools/klenty/) | Outbound Sales | $100/mo | 2026-12-31 |
+| [Klenty](https://getsaaswatcher.com/tools/klenty/) | Outbound Sales | $100/mo | 2027-01-02 |
 | [Klipfolio](https://getsaaswatcher.com/tools/klipfolio/) | Data Warehouse & BI | $120/mo | 2026-12-23 |
 | [KnowBe4](https://getsaaswatcher.com/tools/knowbe4/) | Cybersecurity | $2.40/seat/mo | 2026-12-25 |
 | [Knowify](https://getsaaswatcher.com/tools/knowify/) | Construction | $99/mo | 2026-12-23 |
@@ -378,7 +378,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Lucky Orange](https://getsaaswatcher.com/tools/lucky-orange/) | Heatmap & Session Analytics | $32/mo | 2026-12-13 |
 | [M-Files](https://getsaaswatcher.com/tools/m-files/) | RPA & Documents | $65/user/mo | 2026-12-04 |
 | [Mailchimp](https://getsaaswatcher.com/tools/mailchimp/) | Email Marketing | from $13/mo | 2026-12-31 |
-| [MailerLite](https://getsaaswatcher.com/tools/mailerlite/) | Email Marketing | $10.80/mo | 2026-12-31 |
+| [MailerLite](https://getsaaswatcher.com/tools/mailerlite/) | Email Marketing | $10.80/mo | 2027-01-02 |
 | [Mailgun](https://getsaaswatcher.com/tools/mailgun/) | Email Deliverability | from $15/mo | 2026-12-25 |
 | [Mailjet](https://getsaaswatcher.com/tools/mailjet/) | Email Marketing | $8.10/mo | 2026-12-17 |
 | [Mailreach](https://getsaaswatcher.com/tools/mailreach/) | Email Deliverability | $25/mailbox/mo | 2026-12-22 |
@@ -399,7 +399,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [MileIQ](https://getsaaswatcher.com/tools/mileiq/) | Expense & Travel | $8/user/mo | 2026-12-31 |
 | [MindMeister](https://getsaaswatcher.com/tools/mindmeister/) | Diagramming | $6.50/user/mo | 2026-12-23 |
 | [MindNode](https://getsaaswatcher.com/tools/mindnode/) | Diagramming | $24.99/yr | 2026-12-21 |
-| [Mindomo](https://getsaaswatcher.com/tools/mindomo/) | Diagramming | $7/mo | 2026-12-23 |
+| [Mindomo](https://getsaaswatcher.com/tools/mindomo/) | Diagramming | $7/mo | 2027-01-02 |
 | [Miro](https://getsaaswatcher.com/tools/miro/) | Design Collaboration | $8/user/mo | 2026-12-31 |
 | [Mixmax](https://getsaaswatcher.com/tools/mixmax/) | Outbound Sales | $29/user/mo | 2026-12-23 |
 | [MockFlow](https://getsaaswatcher.com/tools/mockflow/) | UX & Wireframing | $9/editor/mo | 2026-12-23 |
@@ -425,7 +425,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [NocoDB](https://getsaaswatcher.com/tools/nocodb/) | No-Code Databases | $12/user/mo | 2026-12-23 |
 | [noCRM.io](https://getsaaswatcher.com/tools/nocrm-io/) | CRM | $13/user/mo | 2026-12-29 |
 | [Northbeam](https://getsaaswatcher.com/tools/northbeam/) | Ad Analytics | Contact sales | 2026-12-05 |
-| [Notion](https://getsaaswatcher.com/tools/notion/) | Collaboration & Productivity | $10/user/mo | 2026-12-13 |
+| [Notion](https://getsaaswatcher.com/tools/notion/) | Collaboration & Productivity | $10/user/mo | 2027-01-02 |
 | [Novoresume](https://getsaaswatcher.com/tools/novoresume/) | Resume & Career | Free plan | 2026-12-19 |
 | [NowCerts](https://getsaaswatcher.com/tools/nowcerts/) | CRM for Finance & Insurance | $99/mo | 2026-12-05 |
 | [Nuclino](https://getsaaswatcher.com/tools/nuclino/) | Collaboration & Productivity | $6/user/mo | 2026-12-29 |
@@ -435,7 +435,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Okta](https://getsaaswatcher.com/tools/okta/) | Cybersecurity | $6/user/mo | 2026-12-21 |
 | [OnePageCRM](https://getsaaswatcher.com/tools/onepagecrm/) | CRM | $9.95/user/mo | 2026-12-23 |
 | [Onshape](https://getsaaswatcher.com/tools/onshape/) | CAD & 3D | $1,500/user/yr | 2026-12-19 |
-| [Ooma](https://getsaaswatcher.com/tools/ooma/) | Contact Center & VoIP | $19.99/user/mo | 2026-12-25 |
+| [Ooma](https://getsaaswatcher.com/tools/ooma/) | Contact Center & VoIP | $19.99/user/mo | 2027-01-02 |
 | [OpenAI](https://getsaaswatcher.com/tools/openai/) | AI & ML Platforms | $8/mo | 2026-12-23 |
 | [OpenProject](https://getsaaswatcher.com/tools/openproject/) | Roadmaps & PM | €5.95/user/mo | 2026-12-09 |
 | [Ordoro](https://getsaaswatcher.com/tools/ordoro/) | Retail & POS | $59/mo | 2026-12-19 |
@@ -467,7 +467,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Pilot](https://getsaaswatcher.com/tools/pilot/) | Accounting | $99/mo | 2026-12-05 |
 | [Pipedream](https://getsaaswatcher.com/tools/pipedream/) | Automation | $99/mo | 2026-12-27 |
 | [Pipeline CRM](https://getsaaswatcher.com/tools/pipeline-crm/) | CRM | $25/user/mo | 2026-12-04 |
-| [Pipeliner](https://getsaaswatcher.com/tools/pipeliner/) | CRM | $85/user/mo | 2026-12-17 |
+| [Pipeliner](https://getsaaswatcher.com/tools/pipeliner/) | CRM | $85/user/mo | 2027-01-02 |
 | [Pixlr](https://getsaaswatcher.com/tools/pixlr/) | Design & Photo Editing | $1.99/mo | 2026-12-13 |
 | [Plane](https://getsaaswatcher.com/tools/plane/) | Roadmaps & PM | $6/user/mo | 2026-12-09 |
 | [Planet](https://getsaaswatcher.com/tools/planet/) | Robotics & Space | $1,100/yr | 2026-12-23 |
@@ -476,7 +476,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [PlayFab](https://getsaaswatcher.com/tools/playfab/) | Game Development | $99/mo | 2026-12-05 |
 | [Pleo](https://getsaaswatcher.com/tools/pleo/) | Billing & Payments | $14/user/mo | 2026-12-29 |
 | [Plivo](https://getsaaswatcher.com/tools/plivo/) | VoIP & SIP | not printed | 2026-12-21 |
-| [Plotly](https://getsaaswatcher.com/tools/plotly/) | Data Visualization | $70/user/yr | 2026-12-25 |
+| [Plotly](https://getsaaswatcher.com/tools/plotly/) | Data Visualization | $70/user/yr | 2027-01-02 |
 | [Podia](https://getsaaswatcher.com/tools/podia/) | Knowledge Base & LMS | $42/mo | 2026-12-04 |
 | [POEditor](https://getsaaswatcher.com/tools/poeditor/) | Accessibility & Localization | $17/mo | 2026-12-31 |
 | [Portainer](https://getsaaswatcher.com/tools/portainer/) | DevOps & CI/CD | $1,045/yr | 2026-12-23 |
@@ -502,14 +502,14 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Puzzle](https://getsaaswatcher.com/tools/puzzle/) | Finance & Accounting | $30/mo | 2026-12-04 |
 | [Qapita](https://getsaaswatcher.com/tools/qapita/) | Equity & Startup Ops | $1,600/yr | 2026-12-25 |
 | [QuickBooks Online](https://getsaaswatcher.com/tools/quickbooks-online/) | Accounting | $38/mo | 2026-12-05 |
-| [QuickMail](https://getsaaswatcher.com/tools/quickmail/) | Outbound Sales | $49/mo | 2026-12-31 |
+| [QuickMail](https://getsaaswatcher.com/tools/quickmail/) | Outbound Sales | $49/mo | 2027-01-02 |
 | [QuillBot](https://getsaaswatcher.com/tools/quillbot/) | AI Writing | $99.95/yr | 2023-03-21 (archived page) |
 | [QuoteWerks](https://getsaaswatcher.com/tools/quotewerks/) | CPQ, Quotes & Proposals | $44.92/user/mo | 2026-12-05 |
 | [Railway](https://getsaaswatcher.com/tools/railway/) | Cloud Infrastructure | $5/mo | 2026-12-21 |
 | [Raken](https://getsaaswatcher.com/tools/raken/) | Construction Field | $23/user/mo | 2026-12-05 |
 | [Ramp](https://getsaaswatcher.com/tools/ramp/) | Billing & Payments | $15/user/mo + a platform fee | 2026-12-08 |
 | [RangeMe](https://getsaaswatcher.com/tools/rangeme/) | Retail Analytics | $99/yr | 2026-12-27 |
-| [Rank Tracker](https://getsaaswatcher.com/tools/rank-tracker/) | SEO | $29.10/mo | 2026-12-13 |
+| [Rank Tracker](https://getsaaswatcher.com/tools/rank-tracker/) | SEO | $29.10/mo | 2027-01-02 |
 | [Raygun](https://getsaaswatcher.com/tools/raygun/) | Dev Tools | $40/mo | 2026-12-23 |
 | [Recharge](https://getsaaswatcher.com/tools/recharge/) | Product & Subscription | $149/mo | 2026-12-11 |
 | [RedCircle](https://getsaaswatcher.com/tools/redcircle/) | Creator Monetization | $14.99/mo | 2026-12-23 |
@@ -521,9 +521,9 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Remote](https://getsaaswatcher.com/tools/remote/) | HR & Payroll | from $19/employee/mo | 2026-12-23 |
 | [RemotePass](https://getsaaswatcher.com/tools/remotepass/) | Remote Work & Global Payroll | from $15/employee/mo | 2026-12-19 |
 | [Render](https://getsaaswatcher.com/tools/render/) | Cloud Infrastructure | $25/mo | 2026-12-25 |
-| [RentRedi](https://getsaaswatcher.com/tools/rentredi/) | Real Estate | $16.58/mo | 2026-12-29 |
+| [RentRedi](https://getsaaswatcher.com/tools/rentredi/) | Real Estate | $16.58/mo | 2027-01-02 |
 | [RentSpree](https://getsaaswatcher.com/tools/rentspree/) | Property Management | $6.99/mo | 2026-12-19 |
-| [Reply.io](https://getsaaswatcher.com/tools/reply-io/) | Sales Engagement | from $49/user/mo | 2026-12-29 |
+| [Reply.io](https://getsaaswatcher.com/tools/reply-io/) | Sales Engagement | from $49/user/mo | 2027-01-02 |
 | [Reputation.com](https://getsaaswatcher.com/tools/reputation/) | Reviews & Feedback | $80/location/mo | 2026-12-05 |
 | [RescueTime](https://getsaaswatcher.com/tools/rescuetime/) | Productivity & Focus | $84/yr | 2026-12-11 |
 | [Restaurant365](https://getsaaswatcher.com/tools/restaurant365/) | Restaurant & Hospitality | $258/location/mo | 2026-12-23 |
@@ -542,8 +542,8 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Rytr](https://getsaaswatcher.com/tools/rytr/) | AI Writing | $15/mo | 2026-12-23 |
 | [Salesflare](https://getsaaswatcher.com/tools/salesflare/) | CRM | $29/user/mo | 2026-12-22 |
 | [Salesforce](https://getsaaswatcher.com/tools/salesforce/) | CRM | $25/user/mo | 2026-12-13 |
-| [Saleshandy](https://getsaaswatcher.com/tools/saleshandy/) | Outbound Sales | $34/mo | 2026-12-23 |
-| [Salesmate](https://getsaaswatcher.com/tools/salesmate/) | CRM | $23/user/mo | 2026-12-25 |
+| [Saleshandy](https://getsaaswatcher.com/tools/saleshandy/) | Outbound Sales | $34/mo | 2027-01-02 |
+| [Salesmate](https://getsaaswatcher.com/tools/salesmate/) | CRM | $23/user/mo | 2027-01-02 |
 | [Salon Iris](https://getsaaswatcher.com/tools/salon-iris/) | Salon & Spa | $29/mo | 2026-12-13 |
 | [Sanity](https://getsaaswatcher.com/tools/sanity/) | CMS & Publishing | $15/user/mo | 2026-12-31 |
 | [SAP Concur](https://getsaaswatcher.com/tools/sap-concur/) | Billing & Payments | not printed | 2026-12-17 |
@@ -551,18 +551,18 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [ScraperAPI](https://getsaaswatcher.com/tools/scraperapi/) | Web Scraping | $44.10/mo | 2026-12-23 |
 | [ScrapingBee](https://getsaaswatcher.com/tools/scrapingbee/) | Web Scraping | $19/mo | 2026-12-31 |
 | [Screaming Frog](https://getsaaswatcher.com/tools/screaming-frog/) | SEO | $279/yr | 2026-11-02 (archived page) |
-| [SE Ranking](https://getsaaswatcher.com/tools/se-ranking/) | SEO | $103.20/mo | 2026-12-19 |
+| [SE Ranking](https://getsaaswatcher.com/tools/se-ranking/) | SEO | $103.20/mo | 2027-01-02 |
 | [Seamless](https://getsaaswatcher.com/tools/seamless/) | Sales Engagement | $147/mo | 2023-02-17 (archived page) |
 | [Secureframe](https://getsaaswatcher.com/tools/secureframe/) | Security & Compliance | from $7,500/yr | 2026-12-23 |
 | [Segment](https://getsaaswatcher.com/tools/segment/) | Customer Data & Search | from $120/mo | 2026-12-27 |
 | [Sellerboard](https://getsaaswatcher.com/tools/sellerboard/) | Amazon Seller Tools | $15/mo | 2026-12-25 |
 | [Sellfy](https://getsaaswatcher.com/tools/sellfy/) | Ecommerce | $22/mo | 2026-12-05 |
-| [Semrush](https://getsaaswatcher.com/tools/semrush/) | SEO | $117.33/mo | 2026-12-15 |
-| [SendGrid](https://getsaaswatcher.com/tools/sendgrid/) | Developer & API Tools | from $19.95/mo | 2026-12-07 |
+| [Semrush](https://getsaaswatcher.com/tools/semrush/) | SEO | $117.33/mo | 2027-01-02 |
+| [SendGrid](https://getsaaswatcher.com/tools/sendgrid/) | Developer & API Tools | from $19.95/mo | 2027-01-02 |
 | [Sendible](https://getsaaswatcher.com/tools/sendible/) | Social Media Management | $30/mo | 2026-12-17 |
 | [Sentry](https://getsaaswatcher.com/tools/sentry/) | Dev Tools | $26/mo | 2026-12-29 |
 | [Serpstat](https://getsaaswatcher.com/tools/serpstat/) | SEO | $50/mo | 2026-12-19 |
-| [Service Fusion](https://getsaaswatcher.com/tools/service-fusion/) | Field Service | $220/mo | 2026-12-08 |
+| [Service Fusion](https://getsaaswatcher.com/tools/service-fusion/) | Field Service | $220/mo | 2027-01-02 |
 | [Shipt](https://getsaaswatcher.com/tools/shipt/) | Food Delivery & Grocery | $10.99/mo | 2026-12-27 |
 | [Shopify](https://getsaaswatcher.com/tools/shopify/) | Ecommerce | $29/mo | 2026-12-29 |
 | [Shortcut](https://getsaaswatcher.com/tools/shortcut/) | Project Management | $8.50/user/mo | 2026-12-25 |
@@ -580,7 +580,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Sketchfab](https://getsaaswatcher.com/tools/sketchfab/) | CAD & 3D | $15/mo | 2026-12-09 |
 | [SketchUp](https://getsaaswatcher.com/tools/sketchup/) | CAD & 3D | $10.75/user/mo | 2026-12-19 |
 | [Skillshare](https://getsaaswatcher.com/tools/skillshare/) | Learning Platforms | $167.88/yr | 2026-12-04 |
-| [Slack](https://getsaaswatcher.com/tools/slack/) | Collaboration & Productivity | $7.25/user/mo | 2026-12-29 |
+| [Slack](https://getsaaswatcher.com/tools/slack/) | Collaboration & Productivity | $7.25/user/mo | 2027-01-02 |
 | [Slidebean](https://getsaaswatcher.com/tools/slidebean/) | Presentations | $7/mo | 2026-12-21 |
 | [Slides](https://getsaaswatcher.com/tools/slides/) | Presentations | $5/mo | 2026-12-15 |
 | [Slite](https://getsaaswatcher.com/tools/slite/) | Collaboration & Productivity | $10/user/mo | 2026-12-31 |
@@ -589,7 +589,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Smartsheet](https://getsaaswatcher.com/tools/smartsheet/) | Project Management | $9/user/mo | 2026-12-04 |
 | [Smile.io](https://getsaaswatcher.com/tools/smile-io/) | Referral & Loyalty | $15/mo | 2026-12-19 |
 | [Snappa](https://getsaaswatcher.com/tools/snappa/) | Design & Photo Editing | $120/yr | 2026-12-25 |
-| [SocialPilot](https://getsaaswatcher.com/tools/socialpilot/) | Social Media Management | $25.50/mo | 2026-12-31 |
+| [SocialPilot](https://getsaaswatcher.com/tools/socialpilot/) | Social Media Management | $25.50/mo | 2027-01-02 |
 | [Softr](https://getsaaswatcher.com/tools/softr/) | No-Code App Builders | $19/mo | 2026-12-27 |
 | [Spark Hire](https://getsaaswatcher.com/tools/spark-hire/) | Recruiting & Assessment | from $249/mo | 2026-12-29 |
 | [Spendwise](https://getsaaswatcher.com/tools/spendwise/) | Procurement | $9/user/mo | 2026-12-11 |
@@ -597,7 +597,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Sprout Social](https://getsaaswatcher.com/tools/sprout-social/) | Social Media Management | $79/user/mo | 2026-12-05 |
 | [SpyFu](https://getsaaswatcher.com/tools/spyfu/) | SEO | $29/mo | 2026-12-13 |
 | [SquadCast](https://getsaaswatcher.com/tools/squadcast/) | Podcast Tools | $16/user/mo | 2026-12-11 |
-| [Square](https://getsaaswatcher.com/tools/square/) | Billing & Payments | $49/location/mo | 2026-12-23 |
+| [Square](https://getsaaswatcher.com/tools/square/) | Billing & Payments | $49/mo | 2027-01-02 |
 | [Squarespace](https://getsaaswatcher.com/tools/squarespace/) | Website Builders | $19/mo | 2026-12-27 |
 | [Squarespace Commerce](https://getsaaswatcher.com/tools/squarespace-commerce/) | Ecommerce | $19/mo | 2026-12-29 |
 | [Standard Notes](https://getsaaswatcher.com/tools/standard-notes/) | Notes, Writing & Ideation | $90/yr | 2026-12-09 |
@@ -609,14 +609,14 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Strapi](https://getsaaswatcher.com/tools/strapi/) | CMS & Publishing | $45/mo | 2026-12-27 |
 | [StreamYard](https://getsaaswatcher.com/tools/streamyard/) | Video Editing & Creative | $14.99/mo | 2026-12-23 |
 | [Strikingly](https://getsaaswatcher.com/tools/strikingly/) | Website Builders | $8/mo | 2026-12-05 |
-| [Stripe](https://getsaaswatcher.com/tools/stripe/) | Billing & Payments | not printed | 2026-12-27 |
-| [Stripe Atlas](https://getsaaswatcher.com/tools/stripe-atlas/) | Equity & Startup Ops | $500 one-time | 2026-12-29 |
+| [Stripe](https://getsaaswatcher.com/tools/stripe/) | Billing & Payments | not printed | 2026-12-31 |
+| [Stripe Atlas](https://getsaaswatcher.com/tools/stripe-atlas/) | Equity & Startup Ops | $500 one-time | 2027-01-02 |
 | [Sucuri](https://getsaaswatcher.com/tools/sucuri/) | CDN & Media Optimization | $229/yr | 2026-12-19 |
 | [Supabase](https://getsaaswatcher.com/tools/supabase/) | Developer & API Tools | from $25/mo | 2026-12-21 |
 | [Supernova](https://getsaaswatcher.com/tools/supernova/) | Brand Assets | $199/mo | 2026-12-23 |
 | [Surfer SEO](https://getsaaswatcher.com/tools/surfer-seo/) | SEO | $49/mo | 2026-12-23 |
 | [SurveyMonkey](https://getsaaswatcher.com/tools/surveymonkey/) | Surveys & Forms | $39/mo | 2026-12-19 |
-| [Swiftype](https://getsaaswatcher.com/tools/swiftype/) | Customer Data & Search | $79/mo | 2026-12-05 |
+| [Swiftype](https://getsaaswatcher.com/tools/swiftype/) | Customer Data & Search | $79/mo | 2027-01-02 |
 | [Sync](https://getsaaswatcher.com/tools/sync/) | Cloud Storage & Backup | $6/user/mo | 2026-12-23 |
 | [Syncro](https://getsaaswatcher.com/tools/syncro/) | Endpoint & IT Management | $129/user/mo | 2026-12-19 |
 | [Systeme.io](https://getsaaswatcher.com/tools/systeme-io/) | Funnel & Landing Page Builders | $170/yr | 2026-12-23 |
@@ -625,7 +625,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Tailwind](https://getsaaswatcher.com/tools/tailwind/) | Social Media Management | $11.99/Pinterest account/mo | 2026-12-25 |
 | [Tapfiliate](https://getsaaswatcher.com/tools/tapfiliate/) | Affiliate Management | $83/mo | 2026-12-21 |
 | [Teachable](https://getsaaswatcher.com/tools/teachable/) | Knowledge Base & LMS | $29/mo | 2026-12-29 |
-| [Teamgate](https://getsaaswatcher.com/tools/teamgate/) | CRM | $39.90/user/mo | 2026-12-15 |
+| [Teamgate](https://getsaaswatcher.com/tools/teamgate/) | CRM | $39.90/user/mo | 2027-01-02 |
 | [TeamUp](https://getsaaswatcher.com/tools/teamup/) | Gym & Fitness | $119/mo | 2026-12-23 |
 | [Teamwork](https://getsaaswatcher.com/tools/teamwork/) | Project Management | $9.99/user/mo | 2026-12-19 |
 | [Tekmetric](https://getsaaswatcher.com/tools/tekmetric/) | Auto & Dealer | $179/mo | 2026-12-31 |
@@ -648,7 +648,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Travis CI](https://getsaaswatcher.com/tools/travis-ci/) | DevOps & CI/CD | $15/mo | 2026-12-22 |
 | [Treehouse](https://getsaaswatcher.com/tools/treehouse/) | Online Courses | $20.83/mo | 2026-12-11 |
 | [Trello](https://getsaaswatcher.com/tools/trello/) | Project Management | $5/user/mo | 2026-12-25 |
-| [TUNE](https://getsaaswatcher.com/tools/tune/) | Affiliate Management | $1,500/mo | 2026-12-05 |
+| [TUNE](https://getsaaswatcher.com/tools/tune/) | Affiliate Management | $1,500/mo | 2027-01-02 |
 | [Tutanota](https://getsaaswatcher.com/tools/tutanota/) | Email Hosting | €3.60/mo | 2026-12-13 |
 | [Tutor.com](https://getsaaswatcher.com/tools/tutor-com/) | Childcare & Tutoring | $39.99/mo | 2026-12-17 |
 | [Typeform](https://getsaaswatcher.com/tools/typeform/) | Surveys & Forms | $28/mo | 2026-12-07 |
@@ -696,7 +696,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [YNAB](https://getsaaswatcher.com/tools/ynab/) | Fintech & Banking | $14.99/mo | 2026-12-17 |
 | [Yotpo](https://getsaaswatcher.com/tools/yotpo/) | Referral & Loyalty | $89/mo | 2026-12-27 |
 | [Zapier](https://getsaaswatcher.com/tools/zapier/) | Integration & Automation | from $19.99/mo | 2026-12-27 |
-| [Zendesk](https://getsaaswatcher.com/tools/zendesk/) | Help Desk Software | $19/user/mo | 2026-12-19 |
+| [Zendesk](https://getsaaswatcher.com/tools/zendesk/) | Help Desk Software | $19/user/mo | 2027-01-02 |
 | [Zeni](https://getsaaswatcher.com/tools/zeni/) | Finance & Accounting | from $549/mo | 2026-12-05 |
 | [Zenkit](https://getsaaswatcher.com/tools/zenkit/) | Project Management | $8/user/mo | 2026-12-22 |
 | [Zeplin](https://getsaaswatcher.com/tools/zeplin/) | Design Collaboration | $12/user/mo | 2026-12-05 |
@@ -718,50 +718,50 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | Category | Tools with a price | Cheapest paid price | Read on |
 |---|---|---|---|
 | [Accessibility & Localization](https://getsaaswatcher.com/prices/accessibility-localization/) | 5 | $170/yr (Weglot) | 2026-12-17 |
-| [Accounting](https://getsaaswatcher.com/prices/accounting/) | 14 | $9/user/mo (Bonsai) | 2026-12-29 |
+| [Accounting](https://getsaaswatcher.com/prices/accounting/) | 14 | $9/user/mo (Bonsai) | 2027-01-02 |
 | [Accounting Firm](https://getsaaswatcher.com/prices/accounting-firm-extended/) | 2 | no recent price | - |
 | [Ad Analytics](https://getsaaswatcher.com/prices/ads-marketing-analytics/) | 1 | $49/mo (AdEspresso) | 2026-12-31 |
 | [Affiliate Management](https://getsaaswatcher.com/prices/affiliate-management/) | 9 | $29/mo (Refersion) | 2026-12-31 |
 | [AI & ML Platforms](https://getsaaswatcher.com/prices/ai-ml-platforms/) | 6 | $8/mo (OpenAI) | 2026-12-29 |
 | [AI Writing](https://getsaaswatcher.com/prices/ai-writing/) | 9 | $10/mo (ProWritingAid) | 2026-12-31 |
 | [Amazon Seller Tools](https://getsaaswatcher.com/prices/amazon-ecom-seller-tools/) | 4 | $15/mo (Sellerboard) | 2026-12-29 |
-| [Analytics](https://getsaaswatcher.com/prices/analytics/) | 3 | $150/yr (Fathom) | 2026-12-29 |
+| [Analytics](https://getsaaswatcher.com/prices/analytics/) | 3 | $150/yr (Fathom) | 2027-01-02 |
 | [Analytics Engineering](https://getsaaswatcher.com/prices/analytics-engineering/) | 1 | $100/user/mo (dbt) | 2026-12-29 |
-| [API Management](https://getsaaswatcher.com/prices/api-management-dev/) | 1 | $50/mo (Bump.sh) | 2026-12-31 |
+| [API Management](https://getsaaswatcher.com/prices/api-management-dev/) | 1 | $50/mo (Bump.sh) | 2027-01-02 |
 | [Atlassian Suite](https://getsaaswatcher.com/prices/atlassian-suite/) | 1 | $29/mo (Statuspage) | 2026-12-29 |
 | [Auto & Dealer](https://getsaaswatcher.com/prices/automotive-repair-dealer/) | 2 | $179/mo (Tekmetric) | 2026-12-31 |
-| [Automation](https://getsaaswatcher.com/prices/automation-connector/) | 4 | $8.99/mo (Webhook Relay) | 2026-12-29 |
+| [Automation](https://getsaaswatcher.com/prices/automation-connector/) | 4 | $8.99/mo (Webhook Relay) | 2027-01-02 |
 | [Banking, BaaS & Payments](https://getsaaswatcher.com/prices/banking-baas-payments/) | 1 | no recent price | - |
 | [Billing & Payments](https://getsaaswatcher.com/prices/invoicing-payments-expenses/) | 11 | $10/mo (Due) | 2026-12-31 |
 | [Brand Assets](https://getsaaswatcher.com/prices/design-systems-brand-assets/) | 3 | $29/user/mo (UXPin) | 2026-12-31 |
-| [Brand Monitoring & PR](https://getsaaswatcher.com/prices/brand-monitoring-pr/) | 3 | $29/mo (Awario) | 2026-12-31 |
+| [Brand Monitoring & PR](https://getsaaswatcher.com/prices/brand-monitoring-pr/) | 3 | $29/mo (Awario) | 2027-01-02 |
 | [CAD & 3D](https://getsaaswatcher.com/prices/cad-3d-engineering/) | 4 | $10.75/user/mo (SketchUp) | 2026-12-31 |
 | [CDN & Media Optimization](https://getsaaswatcher.com/prices/cdn-media-optimization/) | 7 | $9/mo (ImageKit) | 2026-12-31 |
-| [Childcare & Tutoring](https://getsaaswatcher.com/prices/childcare-education-tutoring/) | 2 | $12/license/mo (Kahoot) | 2026-12-31 |
+| [Childcare & Tutoring](https://getsaaswatcher.com/prices/childcare-education-tutoring/) | 2 | $12/license/mo (Kahoot) | 2027-01-02 |
 | [Cloud Infrastructure](https://getsaaswatcher.com/prices/cloud-infrastructure/) | 5 | $2.50/mo (Vultr) | 2026-12-22 |
-| [Cloud Storage & Backup](https://getsaaswatcher.com/prices/cloud-storage-backup/) | 8 | $0.99/mo (iCloud) | 2026-12-29 |
+| [Cloud Storage & Backup](https://getsaaswatcher.com/prices/cloud-storage-backup/) | 8 | $0.99/mo (iCloud) | 2027-01-02 |
 | [CMS & Publishing](https://getsaaswatcher.com/prices/cms-headless-publishing/) | 6 | $10/repository/mo (Prismic) | 2026-12-31 |
-| [Collaboration & Productivity](https://getsaaswatcher.com/prices/collaboration-productivity/) | 10 | $3/user/mo (Chanty) | 2026-12-29 |
+| [Collaboration & Productivity](https://getsaaswatcher.com/prices/collaboration-productivity/) | 10 | $3/user/mo (Chanty) | 2027-01-02 |
 | [Community Platforms](https://getsaaswatcher.com/prices/community-membership/) | 6 | from $14.58/mo (Meetup) | 2026-12-22 |
 | [Construction](https://getsaaswatcher.com/prices/construction-extended/) | 3 | $49/mo (Contractor Foreman) | 2026-12-31 |
 | [Construction Field](https://getsaaswatcher.com/prices/construction-field/) | 2 | $23/user/mo (Raken) | 2026-12-31 |
 | [Contact Center & VoIP](https://getsaaswatcher.com/prices/contact-center-voip/) | 9 | $10/user/mo (Nextiva) | 2026-12-29 |
-| [Content Intelligence](https://getsaaswatcher.com/prices/content-lead-intelligence/) | 2 | $99/mo (Dashword) | 2026-12-29 |
+| [Content Intelligence](https://getsaaswatcher.com/prices/content-lead-intelligence/) | 2 | $99/mo (Dashword) | 2027-01-02 |
 | [Contract Lifecycle](https://getsaaswatcher.com/prices/contract-lifecycle/) | 1 | from $450/mo (ContractSafe) | 2026-12-22 |
 | [Contracts & eSign](https://getsaaswatcher.com/prices/contracts-legal-esign/) | 5 | $7/mo (SignEasy) | 2026-12-29 |
-| [Conversion & Personalization](https://getsaaswatcher.com/prices/cro-personalization/) | 4 | $79/mo (Instapage) | 2026-12-29 |
+| [Conversion & Personalization](https://getsaaswatcher.com/prices/cro-personalization/) | 4 | $79/mo (Instapage) | 2027-01-02 |
 | [CPQ, Quotes & Proposals](https://getsaaswatcher.com/prices/cpq-quote-proposal/) | 1 | no recent price | - |
-| [Creative Tools](https://getsaaswatcher.com/prices/design-creative-extended/) | 1 | $8/mo (Vectornator) | 2026-12-29 |
-| [Creator Monetization](https://getsaaswatcher.com/prices/creator-monetization/) | 1 | $14.99/mo (RedCircle) | 2026-12-29 |
+| [Creative Tools](https://getsaaswatcher.com/prices/design-creative-extended/) | 1 | $8/mo (Vectornator) | 2027-01-02 |
+| [Creator Monetization](https://getsaaswatcher.com/prices/creator-monetization/) | 1 | $14.99/mo (RedCircle) | 2027-01-02 |
 | [CRM](https://getsaaswatcher.com/prices/crm/) | 23 | $9/mo (Close) | 2026-12-29 |
 | [CRM for Finance & Insurance](https://getsaaswatcher.com/prices/crm-vertical-finance-insurance/) | 1 | $99/mo (NowCerts) | 2026-12-19 |
 | [CRM for Real Estate & Mortgage](https://getsaaswatcher.com/prices/crm-vertical-realestate-mortgage/) | 3 | $95/user/mo (BNTouch) | 2026-12-29 |
-| [Customer Data & Search](https://getsaaswatcher.com/prices/customer-data-search/) | 3 | $79/mo (Swiftype) | 2026-12-29 |
-| [Customer Success](https://getsaaswatcher.com/prices/customer-success/) | 3 | $49/mo (Akita) | 2026-12-29 |
+| [Customer Data & Search](https://getsaaswatcher.com/prices/customer-data-search/) | 3 | $79/mo (Swiftype) | 2027-01-02 |
+| [Customer Success](https://getsaaswatcher.com/prices/customer-success/) | 3 | $49/mo (Akita) | 2027-01-02 |
 | [Customer Support AI](https://getsaaswatcher.com/prices/customer-support-ai/) | 4 | $14/mo (ManyChat) | 2026-12-23 |
-| [Cybersecurity](https://getsaaswatcher.com/prices/cybersecurity/) | 7 | $3/user/mo (Duo) | 2026-12-29 |
+| [Cybersecurity](https://getsaaswatcher.com/prices/cybersecurity/) | 7 | $3/user/mo (Duo) | 2027-01-02 |
 | [Data Privacy & Governance](https://getsaaswatcher.com/prices/data-privacy-governance/) | 5 | $8/mo (Usercentrics) | 2026-12-23 |
-| [Data Visualization](https://getsaaswatcher.com/prices/data-visualization-embedded/) | 3 | $70/user/yr (Plotly) | 2026-12-31 |
+| [Data Visualization](https://getsaaswatcher.com/prices/data-visualization-embedded/) | 3 | $70/user/yr (Plotly) | 2027-01-02 |
 | [Data Warehouse](https://getsaaswatcher.com/prices/data-warehouse-extended/) | 1 | no recent price | - |
 | [Data Warehouse & BI](https://getsaaswatcher.com/prices/data-warehouse-bi/) | 6 | $14/user/mo (Power BI) | 2026-12-31 |
 | [Database & Data Platforms](https://getsaaswatcher.com/prices/database-data-platform/) | 2 | no recent price | - |
@@ -773,15 +773,15 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Developer & API Tools](https://getsaaswatcher.com/prices/api-developer-platform/) | 7 | from $5/active model/mo (Hasura) | 2026-12-31 |
 | [DevOps & CI/CD](https://getsaaswatcher.com/prices/containers-devops/) | 5 | from $15/user/mo (Docker) | 2026-12-31 |
 | [Diagramming](https://getsaaswatcher.com/prices/diagramming-mind-mapping/) | 5 | $24.99/yr (MindNode) | 2026-12-31 |
-| [Digital Adoption](https://getsaaswatcher.com/prices/digital-adoption-product-led/) | 2 | $240/mo (Userflow) | 2026-12-29 |
+| [Digital Adoption](https://getsaaswatcher.com/prices/digital-adoption-product-led/) | 2 | $240/mo (Userflow) | 2027-01-02 |
 | [Ebook & Audiobook Publishing](https://getsaaswatcher.com/prices/ebook-audiobook-publishing/) | 3 | $99.99/yr (Blinkist) | 2026-12-23 |
 | [Ecommerce](https://getsaaswatcher.com/prices/ecommerce/) | 7 | $15/mo (Zoho Commerce) | 2026-12-05 |
 | [Education & LMS](https://getsaaswatcher.com/prices/education-lms/) | 2 | $30/user/yr (Digication) | 2026-12-31 |
-| [Email Deliverability](https://getsaaswatcher.com/prices/email-deliverability/) | 8 | $12/mo (Mailtrap) | 2026-12-29 |
+| [Email Deliverability](https://getsaaswatcher.com/prices/email-deliverability/) | 8 | $12/mo (Mailtrap) | 2027-01-02 |
 | [Email Hosting](https://getsaaswatcher.com/prices/email-hosting/) | 7 | $1.35/user/mo (IceWarp) | 2026-12-29 |
-| [Email Marketing](https://getsaaswatcher.com/prices/email-marketing/) | 16 | $7/mo (Convertful) | 2026-12-29 |
-| [Employee Recognition](https://getsaaswatcher.com/prices/hr-engagement-recognition/) | 3 | $4/user/mo (15Five) | 2026-12-31 |
-| [Endpoint & IT Management](https://getsaaswatcher.com/prices/endpoint-it-management/) | 3 | $2.20/device/mo (Hexnode) | 2026-12-31 |
+| [Email Marketing](https://getsaaswatcher.com/prices/email-marketing/) | 16 | $7/mo (Convertful) | 2027-01-02 |
+| [Employee Recognition](https://getsaaswatcher.com/prices/hr-engagement-recognition/) | 3 | $4/user/mo (15Five) | 2027-01-02 |
+| [Endpoint & IT Management](https://getsaaswatcher.com/prices/endpoint-it-management/) | 3 | $2.20/device/mo (Hexnode) | 2027-01-02 |
 | [Enterprise Security](https://getsaaswatcher.com/prices/cybersecurity-enterprise/) | 1 | $8.99/endpoint/mo (Huntress) | 2026-12-31 |
 | [Equity & Startup Ops](https://getsaaswatcher.com/prices/equity-startup-ops/) | 7 | $297/yr (Doola) | 2026-12-27 |
 | [EV & Charging](https://getsaaswatcher.com/prices/ev-fleet-charging/) | 1 | no recent price | - |
@@ -790,9 +790,9 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Feature Flags](https://getsaaswatcher.com/prices/feature-flags-experimentation/) | 3 | $40/user/mo (GrowthBook) | 2026-12-31 |
 | [Field Service](https://getsaaswatcher.com/prices/field-service-management/) | 3 | $29/mo (Jobber) | 2026-12-31 |
 | [Finance & Accounting](https://getsaaswatcher.com/prices/finance-accounting-extended/) | 2 | $30/mo (Puzzle) | 2026-12-15 |
-| [Financial Close Software](https://getsaaswatcher.com/prices/financial-close-rev-rec/) | 1 | from $500/mo (Leapfin) | 2026-12-29 |
+| [Financial Close Software](https://getsaaswatcher.com/prices/financial-close-rev-rec/) | 1 | from $500/mo (Leapfin) | 2027-01-02 |
 | [Financial Planning](https://getsaaswatcher.com/prices/financial-planning-fpa/) | 4 | $15/mo (LivePlan) | 2026-12-29 |
-| [Fintech & Banking](https://getsaaswatcher.com/prices/fintech-banking/) | 5 | $14.99/mo (YNAB) | 2026-12-29 |
+| [Fintech & Banking](https://getsaaswatcher.com/prices/fintech-banking/) | 5 | $14.99/mo (YNAB) | 2027-01-02 |
 | [Fitness & Wellness](https://getsaaswatcher.com/prices/fitness-wellness/) | 4 | $9.99/mo (TrainHeroic) | 2026-12-31 |
 | [Food Delivery & Grocery](https://getsaaswatcher.com/prices/food-delivery-grocery/) | 1 | $10.99/mo (Shipt) | 2026-12-31 |
 | [Freelance Markets](https://getsaaswatcher.com/prices/freelance-marketplace/) | 1 | $49/mo (WriterAccess) | 2026-12-31 |
@@ -803,32 +803,32 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Government Contracting](https://getsaaswatcher.com/prices/government-contracting/) | 1 | $1,200/user/yr (GovTribe) | 2026-12-23 |
 | [Gym & Fitness](https://getsaaswatcher.com/prices/fitness-gym-extended/) | 2 | $119/mo (TeamUp) | 2026-12-29 |
 | [Healthcare Practice](https://getsaaswatcher.com/prices/healthcare-practice/) | 4 | $49/mo (SimplePractice) | 2026-12-31 |
-| [Heatmap & Session Analytics](https://getsaaswatcher.com/prices/analytics-heatmap-session/) | 6 | $9/mo (GoSquared) | 2026-12-29 |
+| [Heatmap & Session Analytics](https://getsaaswatcher.com/prices/analytics-heatmap-session/) | 6 | $9/mo (GoSquared) | 2027-01-02 |
 | [Help Desk Software](https://getsaaswatcher.com/prices/helpdesk/) | 17 | $7/user/mo (Zoho Desk) | 2026-12-13 |
 | [HR & Payroll](https://getsaaswatcher.com/prices/hr-payroll/) | 7 | $8/employee/mo (Justworks) | 2026-12-31 |
 | [Integration & Automation](https://getsaaswatcher.com/prices/integration-ipaas/) | 1 | from $19.99/mo (Zapier) | 2026-12-31 |
-| [ITSM & Network Management](https://getsaaswatcher.com/prices/itsm-network-management/) | 1 | $19/user/mo (Freshservice) | 2026-12-29 |
+| [ITSM & Network Management](https://getsaaswatcher.com/prices/itsm-network-management/) | 1 | $19/user/mo (Freshservice) | 2027-01-02 |
 | [Knowledge Base & LMS](https://getsaaswatcher.com/prices/knowledge-base-lms/) | 3 | $29/mo (Teachable) | 2026-12-29 |
-| [Learning Platforms](https://getsaaswatcher.com/prices/online-learning-platforms/) | 3 | $8/user/mo (360Learning) | 2026-12-29 |
-| [Local SEO](https://getsaaswatcher.com/prices/local-listing-seo/) | 1 | $16/location/mo (Moz Local) | 2026-12-29 |
+| [Learning Platforms](https://getsaaswatcher.com/prices/online-learning-platforms/) | 3 | $8/user/mo (360Learning) | 2027-01-02 |
+| [Local SEO](https://getsaaswatcher.com/prices/local-listing-seo/) | 1 | $16/location/mo (Moz Local) | 2027-01-02 |
 | [Monitoring & Observability](https://getsaaswatcher.com/prices/observability-monitoring/) | 3 | from $10/user/mo (New Relic) | 2026-12-13 |
 | [No-Code App Builders](https://getsaaswatcher.com/prices/no-code-app-builder/) | 7 | $13/mo (Appy Pie) | 2026-12-31 |
 | [No-Code Databases](https://getsaaswatcher.com/prices/database-no-code-internal/) | 7 | $10/user/mo (Baserow) | 2026-12-31 |
 | [Nonprofit & Membership](https://getsaaswatcher.com/prices/association-church-nonprofit/) | 3 | $72/mo (Breeze) | 2026-12-31 |
-| [Nonprofit Fundraising](https://getsaaswatcher.com/prices/nonprofit-fundraising/) | 3 | $375/yr (Auctria) | 2026-12-29 |
+| [Nonprofit Fundraising](https://getsaaswatcher.com/prices/nonprofit-fundraising/) | 3 | $375/yr (Auctria) | 2027-01-02 |
 | [Notes, Writing & Ideation](https://getsaaswatcher.com/prices/note-writing-ideation/) | 6 | $39.99/yr (Bear) | 2026-12-31 |
 | [Observability](https://getsaaswatcher.com/prices/observability-extended/) | 1 | no recent price | - |
 | [Online Courses](https://getsaaswatcher.com/prices/online-learning-extended/) | 1 | $20.83/mo (Treehouse) | 2026-12-29 |
-| [Outbound Sales](https://getsaaswatcher.com/prices/sales-outreach-extended/) | 10 | $15/user/mo (Yesware) | 2026-12-29 |
+| [Outbound Sales](https://getsaaswatcher.com/prices/sales-outreach-extended/) | 10 | $15/user/mo (Yesware) | 2027-01-02 |
 | [Partner Marketing](https://getsaaswatcher.com/prices/abm-partner-advocacy/) | 2 | no recent price | - |
-| [Password Managers](https://getsaaswatcher.com/prices/password-managers/) | 3 | $1.65/mo (Bitwarden) | 2026-12-31 |
+| [Password Managers](https://getsaaswatcher.com/prices/password-managers/) | 3 | $1.65/mo (Bitwarden) | 2027-01-02 |
 | [Payment Processing](https://getsaaswatcher.com/prices/payments-extended/) | 1 | no recent price | - |
-| [PLM & IoT](https://getsaaswatcher.com/prices/plm-simulation-iot/) | 1 | $99/mo (Ubidots) | 2026-12-29 |
-| [PMO & Portfolio](https://getsaaswatcher.com/prices/pmo-portfolio/) | 1 | $10/user/mo (Celoxis) | 2026-12-29 |
+| [PLM & IoT](https://getsaaswatcher.com/prices/plm-simulation-iot/) | 1 | $99/mo (Ubidots) | 2027-01-02 |
+| [PMO & Portfolio](https://getsaaswatcher.com/prices/pmo-portfolio/) | 1 | $10/user/mo (Celoxis) | 2027-01-02 |
 | [Podcast Tools](https://getsaaswatcher.com/prices/podcast-tools/) | 2 | $190/yr (Castos) | 2026-12-31 |
 | [Presentations](https://getsaaswatcher.com/prices/presentation-infographic/) | 6 | $5/mo (Slides) | 2026-12-31 |
 | [Print on Demand](https://getsaaswatcher.com/prices/print-demand-crowdfunding/) | 2 | $12/mo (Ko-fi) | 2026-12-31 |
-| [Procurement](https://getsaaswatcher.com/prices/procurement-sourcing/) | 2 | $9/user/mo (Spendwise) | 2026-12-29 |
+| [Procurement](https://getsaaswatcher.com/prices/procurement-sourcing/) | 2 | $9/user/mo (Spendwise) | 2027-01-02 |
 | [Product & Subscription](https://getsaaswatcher.com/prices/product-info-subscription-commerce/) | 2 | $99/mo (Smartrr) | 2026-12-31 |
 | [Productivity & Focus](https://getsaaswatcher.com/prices/productivity-focus/) | 4 | $3.33/mo (Freedom) | 2026-12-31 |
 | [Project Management](https://getsaaswatcher.com/prices/project-management/) | 16 | $5/user/mo (Hive) | 2026-12-31 |
@@ -838,7 +838,7 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Real Estate](https://getsaaswatcher.com/prices/real-estate/) | 2 | $9/unit/mo (Avail) | 2026-12-31 |
 | [Recruiting & Assessment](https://getsaaswatcher.com/prices/recruiting-assessment/) | 4 | $74/user/mo (TestGorilla) | 2026-12-31 |
 | [Referral & Loyalty](https://getsaaswatcher.com/prices/referral-loyalty/) | 6 | $15/mo (Smile.io) | 2026-12-31 |
-| [Remote Desktop & Support](https://getsaaswatcher.com/prices/remote-desktop-support/) | 1 | $6/mo (Splashtop) | 2026-12-29 |
+| [Remote Desktop & Support](https://getsaaswatcher.com/prices/remote-desktop-support/) | 1 | $6/mo (Splashtop) | 2027-01-02 |
 | [Remote Work & Global Payroll](https://getsaaswatcher.com/prices/remote-work-global-payroll/) | 4 | from $15/employee/mo (RemotePass) | 2026-12-31 |
 | [Restaurant & Hospitality](https://getsaaswatcher.com/prices/restaurant-hospitality/) | 2 | from $69/mo (TouchBistro) | 2026-12-31 |
 | [Resume & Career](https://getsaaswatcher.com/prices/resume-career/) | 6 | $7.95/mo (ResumeGenius) | 2026-12-31 |
@@ -852,14 +852,14 @@ The data is also on Kaggle, as a copy of 6 December 2026 (529 tools, 134 price c
 | [Salon & Spa](https://getsaaswatcher.com/prices/beauty-salon-spa/) | 1 | $29/mo (Salon Iris) | 2026-12-29 |
 | [Scheduling & Booking](https://getsaaswatcher.com/prices/scheduling-booking/) | 1 | $10/user/mo (Calendly) | 2026-12-31 |
 | [Security & Compliance](https://getsaaswatcher.com/prices/grc-security-compliance/) | 1 | from $7,500/yr (Secureframe) | 2026-12-29 |
-| [SEO](https://getsaaswatcher.com/prices/seo/) | 12 | $29/mo (Ahrefs) | 2026-12-31 |
+| [SEO](https://getsaaswatcher.com/prices/seo/) | 12 | $29/mo (Ahrefs) | 2027-01-02 |
 | [Social Media Management](https://getsaaswatcher.com/prices/social-media-management/) | 12 | $5/channel/mo (Buffer) | 2026-12-31 |
 | [Subscription Analytics](https://getsaaswatcher.com/prices/collections-subscription-analytics/) | 1 | no recent price | - |
 | [Subscription Billing](https://getsaaswatcher.com/prices/subscription-billing/) | 4 | $9/mo (PayWhirl) | 2026-12-31 |
 | [Surveys & Forms](https://getsaaswatcher.com/prices/surveys-forms/) | 3 | $28/mo (Typeform) | 2026-12-31 |
 | [Ticketing](https://getsaaswatcher.com/prices/helpdesk-ticketing/) | 1 | $14/user/mo (Mojo Helpdesk) | 2026-12-31 |
-| [Time Tracking & Resource Planning](https://getsaaswatcher.com/prices/resource-time-tracking/) | 3 | $3.99/user/mo (Clockify) | 2026-12-21 |
-| [UX & Wireframing](https://getsaaswatcher.com/prices/ux-design-wireframing/) | 9 | $3.80/user/mo (Gliffy) | 2026-12-31 |
+| [Time Tracking & Resource Planning](https://getsaaswatcher.com/prices/resource-time-tracking/) | 3 | $3.99/user/mo (Clockify) | 2027-01-02 |
+| [UX & Wireframing](https://getsaaswatcher.com/prices/ux-design-wireframing/) | 9 | $3.80/user/mo (Gliffy) | 2027-01-02 |
 | [Video Calls](https://getsaaswatcher.com/prices/video-calls/) | 4 | $4/user/mo (Microsoft Teams) | 2026-12-22 |
 | [Video Editing & Creative](https://getsaaswatcher.com/prices/video-editing-creative/) | 4 | $49.99/yr (Filmora) | 2026-12-31 |
 | [Voice & Speech AI](https://getsaaswatcher.com/prices/voice-speech-ai/) | 1 | no recent price | - |
@@ -927,7 +927,7 @@ The full method is on the site: [getsaaswatcher.com/methodology](https://getsaas
 
 ## How current is it?
 
-The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 1 January 2027. Today's prices are on the site, on each tool's own page.
+The data files are a fixed copy of 12 December 2026 and their prices do not change. One change was made in the files: prices.csv, 3 rows: Viral Launch. On Dec 22, 2026 the pricing address was replaced by its archived copy, because the old address now leads to another website. The prices are the same. The tables of tools and categories on this page are of 2 January 2027. Today's prices are on the site, on each tool's own page.
 
 ## Found a mistake?
 
